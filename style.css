@@ -1,0 +1,86 @@
+/* Genel Sayfa Ayarları */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f2f4f8;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+/* 👤 Kişisel Kart */
+.profile-card {
+  background-color:rgb(217, 200, 118) ;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.profile-card h1 {
+  margin: 10px 0 5px;
+  font-size: 24px;
+  color: #222;
+}
+
+.profile-card p {
+  font-size: 16px;
+  color: #222;
+}
+
+.socials a {
+  color: #ad0f0f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
+
+/* 💼 Portföy Bölümü */
+.portfolio {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.portfolio h2 {
+  font-size: 26px;
+  color: #ad0f0f;
+  margin-bottom: 20px;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Her bir proje kutusu */
+.project {
+  background-color: rgb(217, 200, 118);
+  width: 250px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+/* Üzerine gelince efekt */
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.project h3 {
+  margin-top: 0;
+  color: #ad0f0f;
+}
